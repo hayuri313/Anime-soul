@@ -1,0 +1,9 @@
+{
+  "name": "ANIME SOUL TWIN",
+  "short_name": "AST",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#F5EFE6",
+  "theme_color": "#672D3B",
+  "lang": "zh-CN"
+}
